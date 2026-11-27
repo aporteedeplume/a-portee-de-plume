@@ -244,7 +244,7 @@ const PRODUCTS = [
     category: "bullet-journal",
     images: ["images/bjf3-a.jpg"],
     price: 26,
-    weight: null,
+    weight: 580,
     available: true,
     shortDesc: "Un journal illustré pour vivre 2027 au rythme de la nature : près de 300 espèces de saison à observer, un mois après l'autre.",
     longDesc: [
