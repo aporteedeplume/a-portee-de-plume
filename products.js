@@ -242,7 +242,7 @@ const PRODUCTS = [
     ref: "BJF3",
     name: "Mon journal illustré 2027 : Sur les chemins du vivant",
     category: "bullet-journal",
-    images: ["images/bjf3-a.jpg"],
+    images: ["images/bjf3-a.jpg", "images/bjf3-b.jpg", "images/bjf3-c.jpg", "images/bjf3-d.jpg", "images/bjf3-e.jpg", "images/bjf3-f.jpg", "images/bjf3-g.jpg", "images/bjf3-h.jpg", "images/bjf3-i.jpg", "images/bjf3-j.jpg", "images/bjf3-k.jpg"],
     price: 26,
     weight: 580,
     available: true,
